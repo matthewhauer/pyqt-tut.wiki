@@ -4,7 +4,7 @@ http://www.tutorialspoint.com/pyqt/pyqt_signals_and_slots.htm
 
 Again, QtGui needs to be replaced with QtWidgets.
 
-SIGNAL is not supported in Qt5.  Looking for an equivalent method.
+SIGNAL is not supported in Qt5.  Looking for an equivalent method.  (Looks like 'use QAction instead')
 
 Python 3 doesn't like "print 'stuff'" lines.  Using "print('stuff')" instead.
 
