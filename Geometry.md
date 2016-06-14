@@ -19,3 +19,12 @@ Then it's setWindowTitle, show, exit(app.exec_()), and Bob's your uncle.
 ## grid_geometry.py
 
 Want an organized grid?  QGridLayout(), then addWidget(Widget, row, col).  Buttons, at least, are scaled horizontally and spaced vertically.
+
+## form_layout.py
+
+Another 'commonly used layout' object.  Create a QFormLayout(), then addRow(Widget, Widget).  'Layout' may be substituted for 'Widget', the whole polymorpyhism thing.
+
+This adds a new control and revisits an old one.
+* QLabel(String) makes a comeback.
+* QRadioButton(String) is new.
+* QLineEdit() is a new one, and creates a text input field.
